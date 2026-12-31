@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+*.pt
+*.pth
+*.safetensors
+.DS_Store
+
+# Keep individual attempts and generated test artifacts local.
+work/
+PROGRESS.local.md
+*.local.ipynb
