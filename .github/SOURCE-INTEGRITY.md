@@ -1,5 +1,6 @@
 # Offline integrity gate
 The workflow checks tracked UTF-8 first-party text selected by explicit paths:
+- `AGENTS.md`
 - `.github/`
 - `lessons/`
 - `reference/python/`
