@@ -7,6 +7,7 @@ The workflow checks tracked UTF-8 first-party text selected by explicit paths:
 - `reference/Graphing_Workshop.ipynb`
 - `workbook.ipynb`
 - `README.md`
+- `PIPELINE.md`
 - `LEARNING.md`
 - `MAP.md`
 - `NOTATION.md`

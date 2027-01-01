@@ -9,7 +9,7 @@ import subprocess
 import sys
 import tomllib
 
-SCOPE = ['AGENTS.md', '.github/', 'lessons/', 'reference/python/', 'reference/Graphing_Workshop.ipynb', 'workbook.ipynb', 'README.md', 'LEARNING.md', 'MAP.md', 'NOTATION.md', 'PRACTICE.md', 'SOURCES.md']
+SCOPE = ['PIPELINE.md', 'AGENTS.md', '.github/', 'lessons/', 'reference/python/', 'reference/Graphing_Workshop.ipynb', 'workbook.ipynb', 'README.md', 'LEARNING.md', 'MAP.md', 'NOTATION.md', 'PRACTICE.md', 'SOURCES.md']
 TEXT_SUFFIXES = {'.py', '.sh', '.bash', '.json', '.ipynb', '.toml', '.yaml',
                  '.yml', '.md', '.txt', '.tsv', '.html', '.js', '.css', '.c', '.h'}
 SIGNATURES = {
